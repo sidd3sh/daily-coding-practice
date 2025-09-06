@@ -1,0 +1,139 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+
+# Package Files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Maven
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# VS Code
+.vscode/
+.history/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Others
+node_modules/
+.env
+
+# Ignore test reports
+/test-output/
+/test-results/
+
+# Ignore coverage reports
+/coverage/
+
+# Ignore build artifacts
+/dist/
+
+# Ignore dependency directories
+/.gradle/
+/.mvn/
+
+# Ignore local environment files
+local.properties
+
+# Ignore logs
+*.log
+
+# Ignore temporary files
+*.tmp
+*.bak
+*.swp
+
+# Ignore compiled files
+*.class
+
+# Ignore generated files
+/generated/
+
+# Ignore IDE specific files
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Ignore VSCode specific files
+.vscode/
+
+# Ignore Mac system files
+.DS_Store
+
+# Ignore Windows system files
+Thumbs.db
+
+# Ignore JetBrains IDEs
+*.idea/
+*.iml
+*.ipr
+*.iws
+
+# Ignore build output
+/build/
+/out/
+/target/
+
+# Ignore test output
+/test-output/
+
+# Ignore coverage output
+/coverage/
+
+# Ignore dependency directories
+/node_modules/
+
+# Ignore environment files
+.env
+
+# Ignore logs
+*.log
+
+# Ignore temporary files
+*.tmp
+*.bak
+*.swp
+
+# Ignore generated files
+/generated/
+
+# Ignore local properties
+local.properties
+
+# Ignore gradle wrapper jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Ignore maven wrapper jar
+!.mvn/wrapper/maven-wrapper.jar
+
